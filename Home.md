@@ -1,41 +1,20 @@
-# Welcome
+Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om aanvullend studiemateriaal voor de cursus "PEE20 - Project Electrical Engineering 2" te verspreiden.
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/PEE10/issues) aan.
 
-## Wiki features
+## Cursushandleiding
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo) shows how various elements are rendered. The [Bitbucket documentation](https://confluence.atlassian.com/x/FA4zDQ) has more information about using a wiki.
+- [Cursushandleiding_ELEPEE10_2022-2023.pdf](Cursushandleiding_ELEPEE10_2022-2023.pdf)
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+## Projectdocument
+- [Opdrachtomschrijving_PEE20_2021-2022.pdf](Opdrachtomschrijving_PEE20_2021-2022.pdf)
 
-Go ahead and try:
+## Templates
+- [Template_PvA.docx](Template_PvA.docx)
 
-```
-$ git clone https://bitbucket.org/HR_ELEKTRO/pee10.git/wiki
-```
+## Presentaties
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+- [Presentatie week 1](Presentaties/PEE20_Les_Week1.pdf)
 
-## Syntax highlighting
-
-
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://pygments.org/
-
-
-Here's an example of some Python code:
-
-```python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
+## Tips en links voor de verschillende deelsystemen
+- [Tips per deelsysteem](PEE20_Tips_Informatie.pdf)
