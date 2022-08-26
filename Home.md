@@ -17,4 +17,4 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 - [Presentatie week 1](PEE10_Les1_2022.pptx)
 
 ## Tips en links voor de verschillende deelsystemen
-- [Tips per deelsysteem](PEE20_Tips_Informatie.pdf)
+- [Tips per deelsysteem](PEE10_Tips_Informatie.pdf)
