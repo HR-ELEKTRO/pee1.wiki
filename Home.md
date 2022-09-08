@@ -16,5 +16,9 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 - [Presentatie week 1](PEE10_Les1_2022.pptx)
 
+## Projecthandboek elektrotechniek
+
+- [Projecthandboek HR-ELE](Projecthandboek.pdf)
+
 ## Tips en links voor de verschillende deelsystemen
 - [Tips per deelsysteem](PEE10_Tips_Informatie.pdf)
