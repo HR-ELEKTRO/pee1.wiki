@@ -18,6 +18,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 - [Presentatie week 2](PEE10_Les2_2022.pptx)
 - [Presentatie week 3](PEE10_Les3_2022.pptx)
 - [Presentatie week 4](PEE10_Les4_2022.pptx)
+- [Presentatie week 5](PEE10_Les5_2022.pptx)
 
 ## Projecthandboek elektrotechniek
 
