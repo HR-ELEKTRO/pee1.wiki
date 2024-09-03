@@ -7,19 +7,14 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 - [Cursushandleiding_ELEPEE10_2023-2024.pdf](Cursushandleiding_ELEPEE10_2023-2024.pdf)
 
 ## Projectdocument
-- [Projectdocument](Template_Projectdocument_2022_ingevuld_PEE10.docx)
+
 
 ## Templates
 - [Template Plan van Aanpak](PvA_template.docx)
 
 ## Presentaties
 
-- [Presentatie week 1](PEE10_Les1_2022.pptx)
-- [Presentatie week 2](PEE10_Les2_2022.pptx)
-- [Presentatie week 3](PEE10_Les3_2022.pptx)
-- [Presentatie week 4](PEE10_Les4_2022.pptx)
-- [Presentatie week 5](PEE10_Les5_2022.pptx)
-- [Presentatie week 6](PEE10_Les6_2022.pptx)
+
 
 ## Bestanden behorend bij presentaties
 
