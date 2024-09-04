@@ -8,6 +8,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Projectdocument
 
+- template beschikbaar in week 2
 
 ## Templates
 - [Template Plan van Aanpak](PvA_template.docx)
