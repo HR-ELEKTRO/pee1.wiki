@@ -4,7 +4,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Cursushandleiding
 
-- [Cursushandleiding_ELEPEE10_2023-2024.pdf](Cursushandleiding_ELEPEE10_2023-2024.pdf)
+- [Cursushandleiding_ELEPEE10_2024-2025.pdf](Cursushandleiding_ELEPEE10_2024-2025.pdf)
 
 ## Projectdocument
 
