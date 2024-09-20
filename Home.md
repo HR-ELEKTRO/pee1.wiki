@@ -17,6 +17,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 - [Presentatie week 1](PEE10_Les1_2024.pdf)
 - [Presentatie week 2](PEE10_Les2_2024.pdf)
+- [Presentatie week 3](PEE10_Les3_2024.pdf)
 
 ## Bestanden behorend bij presentaties
 
