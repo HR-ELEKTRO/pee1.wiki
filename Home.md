@@ -10,7 +10,11 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 ## Presentaties
 
 - [Presentatie week 1](PEE10_Les1_2025.pdf)
+- [Presentatie week 2](PEE10_Les2_2025.pdf)
 
+## Template projectdocument
+
+- [Template Projectdocument](Template_Projectdocument_2025_ingevuld_PEE10.pdf)
 
 ## Bestanden behorend bij presentaties
 
