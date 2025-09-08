@@ -14,7 +14,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Template projectdocument
 
-- [Template Projectdocument](Template_Projectdocument_2025_ingevuld_PEE10.pdf)
+- [Template Projectdocument](Template_Projectdocument_2025_ingevuld_PEE10.docx)
 
 ## Bestanden behorend bij presentaties
 
