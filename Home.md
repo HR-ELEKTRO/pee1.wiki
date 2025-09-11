@@ -18,7 +18,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Bestanden behorend bij presentaties
 
-- [Week 6 - LTspice ideale opamp versus echte opamp](Simulatie.asc)
+- [Week 6 - LTspice ideale opamp versus echte opamp](./Simulatie.zip)
 
 ## Projecthandboek elektrotechniek
 
