@@ -25,4 +25,4 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 - [Projecthandboek HR-ELE](Projecthandboek.pdf)
 
 ## Tips en links voor de verschillende deelsystemen
-- *Deze worden later toegevoegd*
+- [Projecthandboek HR-ELE](PEE10_tips.pdf)
