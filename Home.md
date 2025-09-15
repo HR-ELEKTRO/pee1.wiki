@@ -25,4 +25,4 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 - [Projecthandboek HR-ELE](Projecthandboek.pdf)
 
 ## Tips en links voor de verschillende deelsystemen
-- [Projecthandboek HR-ELE](PEE10_tips.pdf)
+- [Tips voor het ontwerpen van je versterker](PEE10_tips.pdf)
