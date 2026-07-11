@@ -1,11 +1,10 @@
-Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om aanvullend studiemateriaal voor de cursus "PEE10 - Project Electrical Engineering 1" te verspreiden.
+Deze repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om aanvullend studiemateriaal voor de cursus "PEE1 - Project Elektrotechniek 1" te verspreiden.
 
-De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/PEE10/issues) aan.
+De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://github.com/HR-ELEKTRO/pee1/issues) aan.
 
 ## Cursushandleiding
 
 - [Cursushandleiding_ELEPEE10_2025-2026.pdf](Cursushandleiding_ELEPEE10_2025-2026.pdf)
-
 
 ## Presentaties
 
