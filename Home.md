@@ -13,10 +13,10 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 - [Presentatie week 1](PEE10_Les1_2025.pdf)
 - [Presentatie week 2](PEE10_Les2_2025.pdf)
 
-## Template projectdocument
+<!--## Template projectdocument
 
 - [Template Projectdocument](Template_Projectdocument_2025_ingevuld_PEE10.docx)
-- [Template Bijlage Unittestrapport](Template_Bijlage-unittest_Projectdocument_2025.docx)
+- [Template Bijlage Unittestrapport](Template_Bijlage-unittest_Projectdocument_2025.docx)-->
 
 ## Bestanden behorend bij presentaties
 
