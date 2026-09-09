@@ -13,6 +13,8 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 - [Presentatie week 1](PEE10_Les1_2025.pdf)
 - [Presentatie week 2](PEE10_Les2_2025.pdf)
 
+## Projectdocumenten
+- [Requirements document](Doc_RequirementsPEE1_2026.docx)
 <!--## Template projectdocument
 
 - [Template Projectdocument](Template_Projectdocument_2025_ingevuld_PEE10.docx)
