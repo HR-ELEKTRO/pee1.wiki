@@ -15,6 +15,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 
 ## Projectdocumenten
 - [Requirements document](Doc_RequirementsPEE1_2026.docx)
+- [Architectuur document](Doc_ArchitectuurPEE1_2026.docx)
 <!--## Template projectdocument
 
 - [Template Projectdocument](Template_Projectdocument_2025_ingevuld_PEE10.docx)
