@@ -38,10 +38,6 @@ Hier staan voorbeelden van documenten om te gebruiken als inspiratie. Dit is om 
 - [Versterker ontwerp document](Voorbeelden/OntwerpVersterker/Voorbeeld_Detailontwerp_Versterker.pdf)
 - [Versterker simulatie](Voorbeelden/OntwerpVersterker/simulatieVersterker.zip)
 
-## Bestanden behorend bij presentaties
-
-- [LTspice ideale opamp versus echte opamp](./Simulatie.zip)
-
 ## Projecthandboek elektrotechniek
 
 - [Projecthandboek HR-ELE](Projecthandboek.pdf)
