@@ -27,7 +27,7 @@ Hier staan voorbeelden van documenten om te gebruiken als inspiratie. Dit is om 
 
 ### Ontwerp voorbeeld NE555
 - [NE555 ontwerp document](Voorbeelden/OntwerpNE555/Voorbeeld_Detailontwerp_NE555.pdf)
-- [NE555 simulatie](Voorbeelden/OntwerpNE555/Voorbeeld_Schakeling_NE555.asc)
+- [NE555 simulatie](Voorbeelden/OntwerpNE555/Voorbeeld_Schakeling_NE555.zip)
 
 ### Ontwerp voorbeeld stage (derdejaar) niveau
 - [Versterker ontwerp document](Voorbeelden/OntwerpVersterker/Voorbeeld_Detailontwerp_Versterker.pdf)
