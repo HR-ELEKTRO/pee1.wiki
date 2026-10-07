@@ -38,9 +38,9 @@ Hier staan voorbeelden van documenten om te gebruiken als inspiratie. Dit is om 
 - [Versterker ontwerp document](Voorbeelden/OntwerpVersterker/Voorbeeld_Detailontwerp_Versterker.pdf)
 - [Versterker simulatie](Voorbeelden/OntwerpVersterker/simulatieVersterker.zip)
 
-### Test voorbeeld NE555
+### Unittest voorbeeld NE555
 
-- [NE555 test document](Voorbeelden/TestNE555/Testfase_Draft.pdf)
+- [NE555 unittest document](Voorbeelden/TestNE555/Testfase_Draft.pdf)
 
 ## Projecthandboek elektrotechniek
 
